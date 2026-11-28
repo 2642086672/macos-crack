@@ -1,0 +1,924 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key> Force Keyboard:</key>
+	<string> 强制键盘：</string>
+	<key>+ number to action result items</key>
+	<string>+ 数字键执行结果项</string>
+	<key>- Excluding ~/Library</key>
+	<string>- 排除 ~/Library</string>
+	<key>- not recommended!</key>
+	<string>- 不推荐！</string>
+	<key>...after copying it to the clipboard.</key>
+	<string>……复制到剪贴板之后。</string>
+	<key>1 Month</key>
+	<string>1 个月</string>
+	<key>24 Hours</key>
+	<string>24 小时</string>
+	<key>3 Months</key>
+	<string>3 个月</string>
+	<key>7 Days</key>
+	<string>7 天</string>
+	<key>= before your calculation enables advanced mode which is based on GCMathParser. Available functions:
+
+sin, cos, tan, log, log2, ln, exp, abs, sqrt, asin, acos, atan, sinh, cosh, tanh, asinh, acosh, atanh, ceil, floor, round, trunc, rint, near, dtor, rtod.</key>
+	<string>在计算式前输入 = 即可启用基于 GCMathParser 的高级模式。可用函数：
+
+sin, cos, tan, log, log2, ln, exp, abs, sqrt, asin, acos, atan, sinh, cosh, tanh, asinh, acosh, atanh, ceil, floor, round, trunc, rint, near, dtor, rtod。</string>
+	<key>About</key>
+	<string>关于</string>
+	<key>About the Powerpack</key>
+	<string>关于增强包</string>
+	<key>Access Historic Usage</key>
+	<string>查看历史用量</string>
+	<key>Access and search the history in Alfred's default results.</key>
+	<string>在 Alfred 的默认结果中访问和搜索历史记录。</string>
+	<key>Access previously typed queries in Alfred, how history is stored, and how much is available.</key>
+	<string>访问 Alfred 中之前输入过的查询，了解历史记录的存储方式以及可用容量。</string>
+	<key>Action</key>
+	<string>动作</string>
+	<key>Action Modifier:</key>
+	<string>动作修饰键：</string>
+	<key>Action visible results</key>
+	<string>对可见结果执行动作</string>
+	<key>Actions</key>
+	<string>动作</string>
+	<key>Activate</key>
+	<string>激活</string>
+	<key>Activate Alfred Powerpack</key>
+	<string>激活 Alfred 增强包</string>
+	<key>Activating your Powerpack...</key>
+	<string>正在激活增强包……</string>
+	<key>Add</key>
+	<string>添加</string>
+	<key>Add iOS Remote</key>
+	<string>添加 iOS 遥控</string>
+	<key>Add to Contacts</key>
+	<string>加入联系人</string>
+	<key>Advanced</key>
+	<string>高级</string>
+	<key>Advanced...</key>
+	<string>高级…</string>
+	<key>Advanced:</key>
+	<string>高级：</string>
+	<key>Alfred Forum</key>
+	<string>Alfred 论坛</string>
+	<key>Alfred Forum is the fastest way to get help and support. If you have a question that cannot be shared publicly, please email info@alfredapp.com</key>
+	<string>Alfred 论坛是获得帮助与支持最快的途径。若有不便公开的问题，请发邮件至 info@alfredapp.com</string>
+	<key>Alfred Hotkey</key>
+	<string>Alfred 热键</string>
+	<key>Alfred Hotkey:</key>
+	<string>Alfred 热键：</string>
+	<key>Alfred Remote is your personal command centre for Alfred for Mac.</key>
+	<string>Alfred Remote 是你在 Mac 上使用 Alfred 的个人指挥中心。</string>
+	<key>Alfred is an award-winning app for Mac macOS which boosts your efficiency with hotkeys and keywords. Search your Mac and the web effortlessly, and control your Mac using customised actions with the Powerpack.</key>
+	<string>Alfred 是一款屡获殊荣的 macOS 应用，通过热键和关键词大幅提升效率。轻松搜索你的 Mac 与网络，并用增强包自定义动作控制你的 Mac。</string>
+	<key>Alfred is an award-winning app for macOS which boosts your efficiency with hotkeys and keywords. Search your Mac and the web effortlessly, and control your Mac using customised actions with the Powerpack.</key>
+	<string>Alfred 是一款屡获殊荣的 macOS 应用，通过热键和关键词大幅提升效率。轻松搜索你的 Mac 与网络，并用增强包自定义动作控制你的 Mac。</string>
+	<key>Alfred is ready to be updated...</key>
+	<string>Alfred 已准备好更新……</string>
+	<key>Alfred maintains an index of the selected bookmarks sources. Deselect items if they aren't required, as this will help keep Alfred light weight.</key>
+	<string>Alfred 会为所选书签来源维护索引。如果不需要某些项目，请取消勾选，这有助于让 Alfred 保持轻量。</string>
+	<key>Alfred requires certain permissions to enable him to automate your Mac. This button will help you enable these permissions.</key>
+	<string>Alfred 需要一些权限才能在 Mac 上执行自动化操作。此按钮会帮你开启这些权限。</string>
+	<key>Alfred uses the clipboard when obtaining the selected item with a hotkey. Optionally restore the previous clipboard contents. Note that buffering the clipboard contents can make Alfred use more memory.</key>
+	<string>Alfred 通过热键获取所选项目时会使用剪贴板。你可以选择恢复之前的剪贴板内容。注意，缓存剪贴板内容可能会让 Alfred 占用更多内存。</string>
+	<key>Along with Alfred's standard knowledge, re-latch most recently used results to the actioned keyword much faster.</key>
+	<string>配合 Alfred 的标准学习功能，让最近使用过的结果更快地重新关联到已执行的关键词。</string>
+	<key>Always</key>
+	<string>总是</string>
+	<key>Appearance</key>
+	<string>外观</string>
+	<key>AppleScripts</key>
+	<string>AppleScript</string>
+	<key>Applications</key>
+	<string>应用程序</string>
+	<key>Applications are cached for the fastest possible response. The cache manages itself, but if something funny is going on, clearing the cache may help. Reindex macOS rebuilds your Mac's low level file index.</key>
+	<string>应用会被缓存，以获得最快的响应。缓存会自动管理，但如果出现异常，清除缓存可能会有帮助。重新索引 macOS 会重建你 Mac 的底层文件索引。</string>
+	<key>Applications:</key>
+	<string>应用程序：</string>
+	<key>Apply</key>
+	<string>应用</string>
+	<key>Archives</key>
+	<string>归档</string>
+	<key>Are you sure?</key>
+	<string>确定吗？</string>
+	<key>Auto Hide Alfred when showing Large Type</key>
+	<string>显示大字号时自动隐藏 Alfred</string>
+	<key>Auto-highlight top result</key>
+	<string>自动高亮首选结果</string>
+	<key>Automatic</key>
+	<string>自动</string>
+	<key>Automatically check for</key>
+	<string>自动检查</string>
+	<key>Automatically check for updates</key>
+	<string>自动检查更新</string>
+	<key>Automatically store copied items in a searchable clipboard history.</key>
+	<string>自动将复制的项目保存到可搜索的剪贴板历史中。</string>
+	<key>Before Alfred has knowledge to sort results, request files in a pre-sorted order. You can either sort for predictability or performance.</key>
+	<string>在 Alfred 掌握排序结果的信息之前，先按预排序顺序请求文件。你可以选择更可预测或性能更好的排序方式。</string>
+	<key>Bookmarks</key>
+	<string>书签</string>
+	<key>Browse</key>
+	<string>浏览</string>
+	<key>Buffer</key>
+	<string>缓冲区</string>
+	<key>Buy the Alfred Powerpack</key>
+	<string>购买 Alfred 增强包</string>
+	<key>Buy the Powerpack</key>
+	<string>购买增强包</string>
+	<key>By default, the query history is securely held in memory and limited to 200 items. By persisting to disk, your query history will remain through restarts and extend to a longer defined limit.</key>
+	<string>默认情况下，查询历史安全地保存在内存中，最多 200 条。保存到磁盘后，查询历史会在重启后保留，并可延长到更长的上限。</string>
+	<key>Calculator</key>
+	<string>计算器</string>
+	<key>Calendar</key>
+	<string>日历</string>
+	<key>Cancel</key>
+	<string>取消</string>
+	<key>Change Log</key>
+	<string>更新日志</string>
+	<key>Check out our tutorials to learn the basics.</key>
+	<string>查看教程，学习基础知识。</string>
+	<key>Checking for updates, please wait...</key>
+	<string>正在检查更新，请稍候……</string>
+	<key>Choose</key>
+	<string>选择</string>
+	<key>Clear</key>
+	<string>清除</string>
+	<key>Clear Application Cache</key>
+	<string>清除应用缓存</string>
+	<key>Clear History Now</key>
+	<string>立即清除历史记录</string>
+	<key>Clear Knowledge</key>
+	<string>清除知识库</string>
+	<key>Clipboard History</key>
+	<string>剪贴板历史</string>
+	<key>Close</key>
+	<string>关闭</string>
+	<key>Colors</key>
+	<string>颜色</string>
+	<key>Commands, Quitting, Ejecting</key>
+	<string>命令、退出、推出</string>
+	<key>Computer</key>
+	<string>电脑</string>
+	<key>Confirm</key>
+	<string>确认</string>
+	<key>Contacts</key>
+	<string>联系人</string>
+	<key>Continue</key>
+	<string>继续</string>
+	<key>Control macOS directly from your keyboard; ejecting, quitting and hiding apps.</key>
+	<string>通过键盘直接控制 macOS，包括推出、退出和隐藏应用。</string>
+	<key>Control your Mac</key>
+	<string>控制你的 Mac</string>
+	<key>Copied to clipboard</key>
+	<string>已复制到剪贴板</string>
+	<key>Copy Stats</key>
+	<string>复制统计</string>
+	<key>Copy to Clipboard</key>
+	<string>复制</string>
+	<key>Create a Workflow from a Template</key>
+	<string>从模板创建工作流</string>
+	<key>Create a new Workflow</key>
+	<string>新建工作流</string>
+	<key>Custom</key>
+	<string>自定</string>
+	<key>Custom, URLs, History</key>
+	<string>自定义、网址、历史</string>
+	<key>Customise usage of macOS Quick Look, and how Alfred displays file previews.</key>
+	<string>自定义 macOS 快速查看的用法，以及 Alfred 显示文件预览的方式。</string>
+	<key>Debugger Stopped</key>
+	<string>调试器已停止</string>
+	<key>Default</key>
+	<string>默认</string>
+	<key>Default Order:</key>
+	<string>默认排序：</string>
+	<key>Default Results</key>
+	<string>默认结果</string>
+	<key>Define a Word:</key>
+	<string>查询释义：</string>
+	<key>Delete</key>
+	<string>删除</string>
+	<key>Diagnostics...</key>
+	<string>诊断…</string>
+	<key>Dictionary</key>
+	<string>词典</string>
+	<key>Disabled</key>
+	<string>停用</string>
+	<key>Discard changes?</key>
+	<string>放弃更改？</string>
+	<key>Discover the Alfred Powerpack, a set of incredibly powerful features, built on top of the robust core of Alfred. Deeply integrated with macOS, it will make you more productive than ever!
+
+The Powerpack adds many more features, including Clipboard History, iTunes Mini Player, Workflows, File Navigation and Action, 1Password bookmarks integration, Terminal/Shell, Contacts integration and much more.
+
+Curious about the many Powerpack features you can unlock?</key>
+	<string>了解 Alfred 增强包：它是一组功能强大的特性，构建于 Alfred 稳健的核心之上。与 macOS 深度集成，让你比以往更高效！
+
+增强包还增加了许多功能，包括剪贴板历史、iTunes 迷你播放器、工作流、文件导航与动作、1Password 书签集成、终端 / Shell、通讯录集成等等。
+
+想了解你能解锁的众多增强包功能吗？</string>
+	<key>Display, Font</key>
+	<string>显示、字体</string>
+	<key>Do quick mathematical calculations and copy the result to the macOS clipboard.</key>
+	<string>进行快速数学计算，并将结果复制到 macOS 剪贴板。</string>
+	<key>Documents</key>
+	<string>文稿</string>
+	<key>Don't Show:</key>
+	<string>不显示：</string>
+	<key>Don't load navigation / action previews for the given file types. Drop a file above to add the type or select + to add a UTI manually. Useful for previews which require slow network access.</key>
+	<string>不为指定文件类型加载浏览 / 动作预览。可将文件拖到上方添加该类型，或点击 + 手动添加 UTI。适用于需要慢速网络访问才能预览的文件。</string>
+	<key>Don't load navigation / action previews within the given path. Drop folders above to add or use + to add a path manually. Useful for adding slow network drives.</key>
+	<string>不在指定路径中加载浏览 / 动作预览。可将文件夹拖到上方添加，或点击 + 手动添加路径。适用于添加速度较慢的网络驱动器。</string>
+	<key>Download on the</key>
+	<string>下载于</string>
+	<key>Download starting...</key>
+	<string>开始下载……</string>
+	<key>Download update</key>
+	<string>下载更新</string>
+	<key>Duplicate</key>
+	<string>副本</string>
+	<key>Edit</key>
+	<string>编辑</string>
+	<key>Eject All:</key>
+	<string>全部推出：</string>
+	<key>Eject all volumes for type selected above. Please wait until the eject notifications before unplugging your drives.</key>
+	<string>推出上方所选类型的所有卷。请等待推出通知出现后再拔出磁盘。</string>
+	<key>Eject:</key>
+	<string>推出：</string>
+	<key>Email to</key>
+	<string>发邮件给</string>
+	<key>Emails</key>
+	<string>邮件</string>
+	<key>Empty Trash:</key>
+	<string>清倒废纸篓：</string>
+	<key>Enable Alfred Remote Server</key>
+	<string>启用 Alfred 遥控服务器</string>
+	<key>Enable Quick File Search mode</key>
+	<string>启用快速文件搜索模式</string>
+	<key>Enable advanced calculator with keyword '='</key>
+	<string>通过关键词“=”启用高级计算器</string>
+	<key>Enable standard calculator</key>
+	<string>启用标准计算器</string>
+	<key>Enabled</key>
+	<string>启用</string>
+	<key>Enter Full Screen</key>
+	<string>进入全屏</string>
+	<key>Essentials</key>
+	<string>基础</string>
+	<key>Essentials:</key>
+	<string>基础：</string>
+	<key>Exclude:</key>
+	<string>排除：</string>
+	<key>Excluding ~/Library</key>
+	<string>排除 ~/Library</string>
+	<key>Export</key>
+	<string>导出</string>
+	<key>Export information...</key>
+	<string>导出信息…</string>
+	<key>Extras</key>
+	<string>扩展</string>
+	<key>Extras:</key>
+	<string>扩展：</string>
+	<key>Fallbacks</key>
+	<string>后备结果</string>
+	<key>Fallbacks are shown when Alfred is unable to find any results. If the option to intelligently show fallbacks is selected, Alfred will show the fallbacks when relevant.</key>
+	<string>当 Alfred 找不到任何结果时显示后备项。若启用智能显示后备项，Alfred 会在相关时显示。</string>
+	<key>Fallbacks are shown when Alfred is unable to find any results. If the option to intelligently show fallbacks is selected, Alfred will show the fallbacks when relevant. By default, Alfred shows Google, Amazon and Wikipedia.</key>
+	<string>当 Alfred 找不到任何结果时显示后备项。若选择智能显示后备项，Alfred 会在相关时显示。默认情况下，Alfred 会显示 Google、Amazon 和 Wikipedia。</string>
+	<key>Fallbacks:</key>
+	<string>后备结果：</string>
+	<key>Features</key>
+	<string>功能</string>
+	<key>File Actions</key>
+	<string>文件动作</string>
+	<key>File Search</key>
+	<string>文件搜索</string>
+	<key>File Tags:</key>
+	<string>文件标签：</string>
+	<key>Files / Apps:</key>
+	<string>文件 / 应用：</string>
+	<key>Files, Text, URLs</key>
+	<string>文件、文本、网址</string>
+	<key>Fill the Screen</key>
+	<string>铺满屏幕</string>
+	<key>Find out more about how to configure and use workflow objects.</key>
+	<string>了解更多关于配置和使用工作流对象的信息。</string>
+	<key>Find out why the Powerpack is amazing!</key>
+	<string>了解增强包为何如此强大！</string>
+	<key>Fit Large Type Background to Text</key>
+	<string>使大字号背景适应文字</string>
+	<key>Folders</key>
+	<string>文件夹</string>
+	<key>Folders and Files</key>
+	<string>文件夹与文件</string>
+	<key>Folders in Home</key>
+	<string>主目录中的文件夹</string>
+	<key>Font...</key>
+	<string>字体…</string>
+	<key>Force Quit:</key>
+	<string>强制退出：</string>
+	<key>Force the input to a particular decimal separator other than the system locale. You can also use both decimal point and comma as separators to better support developers in a comma-based locale.</key>
+	<string>强制输入使用指定的小数分隔符，而不是系统区域设置的分隔符。你也可以同时使用小数点和逗号作为分隔符，以便更好地支持使用逗号作为小数分隔符的区域。</string>
+	<key>Force the output to a particular decimal separator other than the system locale. Show grouping separator to format e.g. 1,000,000 - Note that this doesn't affect the copied answer, which won't be delimited.</key>
+	<string>强制输出使用指定的小数分隔符，而不是系统区域设置的分隔符。显示千位分隔符可格式化数字，例如 1,000,000。注意，这不会影响复制的结果，复制的结果不带分隔符。</string>
+	<key>Fuzzy capital letters</key>
+	<string>模糊匹配大写字母</string>
+	<key>Fuzzy capital letters (recommended)</key>
+	<string>模糊匹配大写字母（推荐）</string>
+	<key>General</key>
+	<string>常规</string>
+	<key>General and global tweaking of Alfred</key>
+	<string>Alfred 的通用与全局调整</string>
+	<key>Get Info</key>
+	<string>简介</string>
+	<key>Getting Started Guide</key>
+	<string>入门指南</string>
+	<key>Google Chrome Bookmarks</key>
+	<string>Google Chrome 书签</string>
+	<key>Help</key>
+	<string>帮助</string>
+	<key>Help and Documentation</key>
+	<string>帮助与文档</string>
+	<key>Hide</key>
+	<string>隐藏</string>
+	<key>Hide hat on Alfred window</key>
+	<string>隐藏 Alfred 窗口上的帽子</string>
+	<key>Hide menu bar icon</key>
+	<string>隐藏菜单栏图标</string>
+	<key>Hide result shortcuts</key>
+	<string>隐藏结果快捷键</string>
+	<key>Hide:</key>
+	<string>隐藏：</string>
+	<key>History</key>
+	<string>历史</string>
+	<key>History, Merging</key>
+	<string>历史、合并</string>
+	<key>Hotkey</key>
+	<string>热键</string>
+	<key>If selected, Alfred will still launch at login after using the "Quit Alfred" button.</key>
+	<string>勾选后，使用“退出 Alfred”按钮后仍会在登录时启动。</string>
+	<key>If selected, Alfred will still launch at login after using the 'Quit Alfred' button.</key>
+	<string>勾选后，使用“退出 Alfred”按钮后仍会在登录时启动。</string>
+	<key>Ignore thousands grouping separator</key>
+	<string>忽略千位分隔符</string>
+	<key>Images</key>
+	<string>图片</string>
+	<key>Import</key>
+	<string>导入</string>
+	<key>Initialising...</key>
+	<string>正在初始化…</string>
+	<key>Input:</key>
+	<string>输入：</string>
+	<key>Inside Files:</key>
+	<string>文件内容：</string>
+	<key>Instant</key>
+	<string>即时</string>
+	<key>Intelligently show fallbacks at the end of results</key>
+	<string>在结果末尾智能显示后备项</string>
+	<key>International</key>
+	<string>国际</string>
+	<key>Items older than the defined limit will be garbage collected periodically.</key>
+	<string>超过设定上限的项目会被定期清理。</string>
+	<key>Jump in and create a blank Workflow.</key>
+	<string>直接创建一个空白工作流。</string>
+	<key>Keep your most useful snippets always at hand.</key>
+	<string>让最常用的片段随时可用。</string>
+	<key>Keyword</key>
+	<string>关键词</string>
+	<key>Keyword:</key>
+	<string>关键词：</string>
+	<key>Language:</key>
+	<string>语言：</string>
+	<key>Large Type</key>
+	<string>大字号</string>
+	<key>Launch Alfred at login</key>
+	<string>登录时启动 Alfred</string>
+	<key>Launch your Applications</key>
+	<string>启动你的应用</string>
+	<key>Learning:</key>
+	<string>学习：</string>
+	<key>Leave selected item in clipboard</key>
+	<string>将所选项目保留在剪贴板中</string>
+	<key>Limit:</key>
+	<string>上限：</string>
+	<key>Loading...</key>
+	<string>载入…</string>
+	<key>Local Mounted Volumes</key>
+	<string>本地已挂载的卷</string>
+	<key>Lock:</key>
+	<string>锁定：</string>
+	<key>Log Out:</key>
+	<string>注销：</string>
+	<key>Look up words in Alfred or macOS's dictionary and paste them into another application.</key>
+	<string>在 Alfred 或 macOS 词典中查询单词，并将其粘贴到其他应用中。</string>
+	<key>Match Application's keywords in default results</key>
+	<string>在默认结果中匹配应用关键词</string>
+	<key>Messages</key>
+	<string>信息</string>
+	<key>Mini Player</key>
+	<string>迷你播放器</string>
+	<key>Mission Control</key>
+	<string>调度中心</string>
+	<key>Mostly because you won't be touching this stuff much, and it doesn't fit elsewhere in Alfred's preferences ;)</key>
+	<string>主要是因为你不太会动这些设置，而且它们放不进 Alfred 偏好设置的其他位置 ;)</string>
+	<key>Mounts in /Volumes</key>
+	<string>/Volumes 中的挂载项</string>
+	<key>Move Window to Left Side of Screen</key>
+	<string>将窗口移到屏幕左侧</string>
+	<key>Move Window to Right Side of Screen</key>
+	<string>将窗口移到屏幕右侧</string>
+	<key>Move to Trash</key>
+	<string>废纸篓</string>
+	<key>Music</key>
+	<string>音乐</string>
+	<key>Music Mini Player</key>
+	<string>迷你播放器</string>
+	<key>Navigation</key>
+	<string>导航</string>
+	<key>Network:</key>
+	<string>网络：</string>
+	<key>New Folder</key>
+	<string>新建文件夹</string>
+	<key>New to workflows? Try one of our Getting Started templates.</key>
+	<string>第一次使用工作流？试试我们的入门模板。</string>
+	<key>No Previews For:</key>
+	<string>不预览以下对象：</string>
+	<key>No Previews In:</key>
+	<string>不预览位于以下位置的内容：</string>
+	<key>No matching actions</key>
+	<string>无匹配动作</string>
+	<key>None</key>
+	<string>无</string>
+	<key>Not Synced</key>
+	<string>未同步</string>
+	<key>Note: Alfred works most efficiently if you only have 'Essential' items ticked and use the 'open keyword' to find files. You can also press [spacebar] immediately after activating Alfred to quickly enter the file search mode.</key>
+	<string>提示：只勾选“基础”项目并使用 open 关键词查找文件时，Alfred 运行最高效。激活 Alfred 后立即按空格键可快速进入文件搜索模式。</string>
+	<key>Note: Alfred works most efficiently if you only have 'Essential' items ticked and use the 'open' keyword to find files. You can also press [spacebar] immediately after activating Alfred to quickly enter the file search mode.</key>
+	<string>提示：只勾选“基础”项目并使用“open”关键词查找文件时，Alfred 运行效率最高。激活 Alfred 后立即按空格键，即可快速进入文件搜索模式。</string>
+	<key>Now</key>
+	<string>现在</string>
+	<key>OK</key>
+	<string>好</string>
+	<key>Only show enabled searches</key>
+	<string>仅显示已启用的搜索</string>
+	<key>Only show fallbacks when there are no results</key>
+	<string>仅在没有结果时显示后备项</string>
+	<key>Only show words with macOS Dictionary definition</key>
+	<string>仅显示在 macOS 词典中有释义的单词</string>
+	<key>Open</key>
+	<string>打开</string>
+	<key>Open Bookmarks:</key>
+	<string>打开书签：</string>
+	<key>Open Computer in Finder</key>
+	<string>在 Finder 中打开电脑</string>
+	<key>Open in Browser</key>
+	<string>浏览器打开</string>
+	<key>Open macOS Accessibility preferences</key>
+	<string>打开 macOS 辅助功能设置</string>
+	<key>Open macOS Automation preferences</key>
+	<string>打开 macOS 自动化设置</string>
+	<key>Open macOS Contacts preferences</key>
+	<string>打开 macOS 通讯录设置</string>
+	<key>Open macOS Full Disk Access preferences</key>
+	<string>打开 macOS 完全磁盘访问权限设置</string>
+	<key>Open the Follow-Along Guide</key>
+	<string>打开跟随指南</string>
+	<key>Open with</key>
+	<string>打开</string>
+	<key>Open your Folders and Files</key>
+	<string>打开你的文件夹与文件</string>
+	<key>Opening Files:</key>
+	<string>打开文件：</string>
+	<key>Options</key>
+	<string>选项</string>
+	<key>Options...</key>
+	<string>选项…</string>
+	<key>Output:</key>
+	<string>输出：</string>
+	<key>Paste word on action</key>
+	<string>执行动作时粘贴单词</string>
+	<key>Paste your Powerpack code below</key>
+	<string>在下方粘贴你的增强包激活码</string>
+	<key>Perform actions on core results using modifiers. "View in Alfred" requires the Powerpack.</key>
+	<string>使用修饰键对核心结果执行操作。“在 Alfred 中查看”需要增强包。</string>
+	<key>Perform actions on selected items in macOS or Alfred's Results.</key>
+	<string>对 macOS 或 Alfred 结果中的所选项目执行操作。</string>
+	<key>Permissions</key>
+	<string>权限</string>
+	<key>Permissions Sheet</key>
+	<string>权限对话框</string>
+	<key>Permissions:</key>
+	<string>权限：</string>
+	<key>Persistence:</key>
+	<string>持久化：</string>
+	<key>Plist files</key>
+	<string>Plist 文件</string>
+	<key>Powerpack</key>
+	<string>增强包</string>
+	<key>Powerpack Activated</key>
+	<string>增强包已激活</string>
+	<key>Powerpack Required</key>
+	<string>需要增强包</string>
+	<key>Preferences</key>
+	<string>偏好设置</string>
+	<key>Prefix schemes if missing</key>
+	<string>缺少时补全协议前缀</string>
+	<key>Prefix, Custom Integration</key>
+	<string>前缀、自定义集成</string>
+	<key>Press the up arrow with an empty query field to view your previously typed queries. Use ⌃↑ and ⌃↓ to scroll history at any time if these shortcuts have been disassociated from Mission Control.</key>
+	<string>在查询框为空时按上方向键，即可查看之前输入过的查询。如果这些快捷键已与“调度中心”解除关联，可随时使用 ⌃↑ 和 ⌃↓ 滚动历史记录。</string>
+	<key>Preview panels</key>
+	<string>预览面板</string>
+	<key>Previews</key>
+	<string>预览</string>
+	<key>Previews are shown in the actions panel, and when navigating the file system. When disabled, the file type icon will be shown instead.</key>
+	<string>预览会显示在动作面板中，以及浏览文件系统时。禁用后将改为显示文件类型图标。</string>
+	<key>Previews:</key>
+	<string>预览：</string>
+	<key>Query History</key>
+	<string>查询历史</string>
+	<key>Query History:</key>
+	<string>查询历史：</string>
+	<key>Quick Look, Preview panels</key>
+	<string>快速查看、预览面板</string>
+	<key>Quick Look:</key>
+	<string>快速查看：</string>
+	<key>Quick Search:</key>
+	<string>快速搜索：</string>
+	<key>Quickly open the terminal and run shell commands.</key>
+	<string>快速打开终端并运行 Shell 命令。</string>
+	<key>Quit</key>
+	<string>退出</string>
+	<key>Quit Alfred</key>
+	<string>退出 Alfred</string>
+	<key>Quit All:</key>
+	<string>全部退出：</string>
+	<key>Quit and Keep Windows</key>
+	<string>退出并保留窗口</string>
+	<key>Quit:</key>
+	<string>退出：</string>
+	<key>Rebuild</key>
+	<string>重建</string>
+	<key>Rebuild macOS Metadata</key>
+	<string>重建 macOS 元数据</string>
+	<key>Remember last selected category</key>
+	<string>记住上次选择的分类</string>
+	<key>Remote</key>
+	<string>遥控</string>
+	<key>Removable Media</key>
+	<string>可移除介质</string>
+	<key>Removable media will show ejectable removable media such as USB flash drives, DVDs and mounted images. Change the scope above if the drive you want isn't displayed in Alfred's results.</key>
+	<string>可移除介质会显示可推出的设备，例如 U 盘、DVD 和已挂载的镜像。如果你需要的磁盘没有出现在 Alfred 结果中，请更改上方的范围。</string>
+	<key>Remove</key>
+	<string>移除</string>
+	<key>Report a Bug</key>
+	<string>报告问题</string>
+	<key>Request Permissions</key>
+	<string>请求权限</string>
+	<key>Request Permissions...</key>
+	<string>请求权限…</string>
+	<key>Reset</key>
+	<string>重置</string>
+	<key>Restart:</key>
+	<string>重新启动：</string>
+	<key>Restore previous clipboard item (uses more memory)</key>
+	<string>恢复之前的剪贴板项目（会占用更多内存）</string>
+	<key>Result Limit:</key>
+	<string>结果数量上限：</string>
+	<key>Reveal in Finder</key>
+	<string>在Finder显示</string>
+	<key>Reveal in Finder (if local)</key>
+	<string>在 Finder 中显示（若为本地）</string>
+	<key>Revealing Files:</key>
+	<string>显示文件：</string>
+	<key>Revert</key>
+	<string>还原</string>
+	<key>Run in Terminal</key>
+	<string>在终端运行</string>
+	<key>Safari Bookmarks</key>
+	<string>Safari 书签</string>
+	<key>Safari, Chrome</key>
+	<string>Safari、Chrome</string>
+	<key>Save</key>
+	<string>保存</string>
+	<key>Save Image</key>
+	<string>存储图像</string>
+	<key>Save position when dragging Alfred main window</key>
+	<string>拖动 Alfred 主窗口时保存位置</string>
+	<key>Save query history to disk</key>
+	<string>将查询历史保存到磁盘</string>
+	<key>Scope, Types, Fallbacks</key>
+	<string>范围、类型、后备</string>
+	<key>Screen Saver:</key>
+	<string>屏幕保护程序：</string>
+	<key>Search</key>
+	<string>搜索</string>
+	<key>Search Amazon for</key>
+	<string>在 Amazon 搜索</string>
+	<key>Search Google for</key>
+	<string>用 Google 搜索</string>
+	<key>Search Preferences</key>
+	<string>搜索偏好设置</string>
+	<key>Search Safari and Google Chrome bookmarks.</key>
+	<string>搜索 Safari 和 Google Chrome 书签。</string>
+	<key>Search Scope</key>
+	<string>搜索范围</string>
+	<key>Search Scope:</key>
+	<string>搜索范围：</string>
+	<key>Search Wikipedia for</key>
+	<string>在维基百科搜索</string>
+	<key>Search Window</key>
+	<string>搜索窗口</string>
+	<key>Search all file types</key>
+	<string>搜索所有文件类型</string>
+	<key>Search and open your 1Password 1Click Bookmarks.</key>
+	<string>搜索并打开你的 1Password 1Click 书签。</string>
+	<key>Search and view your Apple Address Book.</key>
+	<string>搜索并查看你的 Apple 通讯录。</string>
+	<key>Search for and open files very quickly in Alfred by prefixing your search term with ' or the [spacebar]. Note that this is the best way to find files with Alfred.</key>
+	<string>在 Alfred 中，在搜索词前加上 ' 或按空格键，即可非常快速地搜索并打开文件。注意，这是用 Alfred 查找文件的最佳方式。</string>
+	<key>Search the web using the built-in default web searches or create your own custom web searches.</key>
+	<string>使用内置的默认网页搜索，或创建你自己的自定义网页搜索。</string>
+	<key>Search with Finder</key>
+	<string>用 Finder 搜索</string>
+	<key>Search with default web search</key>
+	<string>使用默认网页搜索</string>
+	<key>Search, Navigation, Buffer</key>
+	<string>搜索、导航、缓冲区</string>
+	<key>Searching...</key>
+	<string>正在搜索…</string>
+	<key>Select</key>
+	<string>选择</string>
+	<key>Select more results for more flexibility or fewer results for higher performance.</key>
+	<string>选择更多结果可获得更高的灵活性，选择较少结果则性能更好。</string>
+	<key>Select the language of the words you would like to look up when using the spell and define actions. Optionally, only show words which have a matching definition in the macOS dictionary.</key>
+	<string>选择使用拼写和释义动作时要查询的单词语言。也可以选择只显示在 macOS 词典中有匹配释义的单词。</string>
+	<key>Select this field and type the hotkey you would like to use to show Alfred</key>
+	<string>选中此栏并按下你想用来呼出 Alfred 的热键</string>
+	<key>Select this field and type the hotkey you would like to use to show Alfred.</key>
+	<string>选中此栏并按下你想用来呼出 Alfred 的热键。</string>
+	<key>Select to open all bookmarks in your macOS default web browser, or in the bookmark's respective source browser.</key>
+	<string>选择后，所有书签将在 macOS 默认网页浏览器中打开，或在各书签所属的来源浏览器中打开。</string>
+	<key>Selection Hotkeys:</key>
+	<string>选中项热键：</string>
+	<key>Server Stopped</key>
+	<string>服务器已停止</string>
+	<key>Set folder and restart Alfred</key>
+	<string>设置文件夹并重启 Alfred</string>
+	<key>Set preferences folder...</key>
+	<string>设置偏好设置文件夹…</string>
+	<key>Sets http_proxy and https_proxy in environment for workflow scripts.</key>
+	<string>为工作流脚本在环境变量中设置 http_proxy 和 https_proxy。</string>
+	<key>Settings</key>
+	<string>设置</string>
+	<key>Setup fallback results</key>
+	<string>设置后备结果</string>
+	<key>Show</key>
+	<string>显示</string>
+	<key>Show Bookmarks:</key>
+	<string>显示书签：</string>
+	<key>Show Large Type on mouse screen</key>
+	<string>在鼠标所在屏幕上显示大字号</string>
+	<key>Show Result Subtext (if hidden)</key>
+	<string>显示结果副文本（如果已隐藏）</string>
+	<key>Show Trash:</key>
+	<string>显示废纸篓：</string>
+	<key>Show in Finder</key>
+	<string>在Finder显示</string>
+	<key>Show latest query if within 5 minutes</key>
+	<string>如果在 5 分钟内，则显示最近一次查询</string>
+	<key>Show rich file previews</key>
+	<string>显示丰富的文件预览</string>
+	<key>Show scroll indicator</key>
+	<string>显示滚动条</string>
+	<key>Show text and results in large characters across your screen.</key>
+	<string>以大字符在屏幕上显示文字和结果。</string>
+	<key>Show thousands grouping separator</key>
+	<string>显示千位分隔符</string>
+	<key>Shut Down:</key>
+	<string>关机：</string>
+	<key>Since Nov 28, 2026, Alfred has been used 0 times. Average 0.0 times per day.</key>
+	<string>自 2026 年 11 月 28 日起，Alfred 已使用 0 次，平均每天 0.0 次。</string>
+	<key>Sleep Displays:</key>
+	<string>显示器睡眠：</string>
+	<key>Sleep:</key>
+	<string>睡眠：</string>
+	<key>Snippets</key>
+	<string>片段</string>
+	<key>Snippets, Clippings</key>
+	<string>文本片段、剪贴</string>
+	<key>Sort by Last Used, Last Modified (More Predictable)</key>
+	<string>按最近使用、最近修改排序（更可预测）</string>
+	<key>Source files</key>
+	<string>源文件</string>
+	<key>Sources:</key>
+	<string>来源：</string>
+	<key>Spell a Word:</key>
+	<string>拼写建议：</string>
+	<key>Spelling, Definitions</key>
+	<string>拼写、释义</string>
+	<key>Standard Mode</key>
+	<string>标准模式</string>
+	<key>Standard maths calculations can be done by simply typing your expression such as 15*3</key>
+	<string>直接输入表达式即可进行标准数学运算，例如 15*3</string>
+	<key>Standard, Advanced</key>
+	<string>标准、高级</string>
+	<key>Standard:</key>
+	<string>标准：</string>
+	<key>Start Dictation…</key>
+	<string>开始听写…</string>
+	<key>Startup</key>
+	<string>启动</string>
+	<key>Startup:</key>
+	<string>启动：</string>
+	<key>Store typed query</key>
+	<string>保存已输入的查询</string>
+	<key>Subtext</key>
+	<string>副文本</string>
+	<key>Sync</key>
+	<string>同步</string>
+	<key>Syncing:</key>
+	<string>同步：</string>
+	<key>System</key>
+	<string>系统</string>
+	<key>System Commands</key>
+	<string>系统命令</string>
+	<key>System Settings</key>
+	<string>系统设置</string>
+	<key>Take control of Music.app to find and play your favourite music, or let Alfred pick for you.</key>
+	<string>控制 Music.app，查找并播放你喜欢的音乐，或让 Alfred 为你挑选。</string>
+	<key>Tap Shift to Quick Look the selected item in Alfred. Alternatively, use ⌘Y.</key>
+	<string>在 Alfred 中轻按 Shift 键即可快速预览所选项目，也可使用 ⌘Y。</string>
+	<key>Tell me more about workflows</key>
+	<string>进一步了解工作流</string>
+	<key>Terminal</key>
+	<string>终端</string>
+	<key>Text Files</key>
+	<string>文本文件</string>
+	<key>The code will look similar to this:</key>
+	<string>激活码大致如下所示：</string>
+	<key>These are the main results Alfred presents by default, and where he looks for them.</key>
+	<string>这些是 Alfred 默认呈现的主要结果，以及他去哪里查找它们。</string>
+	<key>These folders define where Alfred looks for files, applications and metadata. Fewer paths give more accurate results. Drop folders above from Finder or Alfred.</key>
+	<string>这些文件夹决定了 Alfred 查找文件、应用和元数据的位置。路径越少结果越准确。可从 Finder 或 Alfred 拖动文件夹到上方。</string>
+	<key>This feature requires the Powerpack</key>
+	<string>此功能需要增强包</string>
+	<key>This folder can be local or under the control of a syncing service.
+
+Ensure that the sync service is configured to keep Alfred's files local and always available. See the Sync help page for more details on choosing a suitable service.
+
+Note: Some settings are unique to each Mac allowing you to customise Alfred on a per-Mac basis. See help for more info.</key>
+	<string>此文件夹可以在本地，也可以由同步服务控制。
+
+请确保同步服务将 Alfred 的文件保留在本地并始终可用。关于如何选择合适的服务，请参阅同步帮助页面。
+
+注意：部分设置是每台 Mac 独有的，允许你按 Mac 分别自定义 Alfred。更多信息请参阅帮助。</string>
+	<key>This tells Alfred which websites to use for web searching such as amazon.ca or ebay.com.</key>
+	<string>这告诉 Alfred 使用哪些网站进行网页搜索，例如 amazon.ca 或 ebay.com。</string>
+	<key>This tells Alfred which websites to use for web searching such as amazon.co.uk or ebay.com.</key>
+	<string>这告诉 Alfred 使用哪些网站进行网页搜索，例如 amazon.co.uk 或 ebay.com。</string>
+	<key>This will force Alfred to use the specified keyboard locale. Leave blank (default) and Alfred won't switch keyboards.</key>
+	<string>这会强制 Alfred 使用指定的键盘布局。留空（默认）时，Alfred 不会切换键盘。</string>
+	<key>Title</key>
+	<string>标题</string>
+	<key>Toggle Mute:</key>
+	<string>切换静音：</string>
+	<key>Top Result Keyword Latching</key>
+	<string>首选结果关键词锁定</string>
+	<key>Trigger</key>
+	<string>触发器</string>
+	<key>Troubleshoot common configuration issues with Alfred and your Mac.</key>
+	<string>排查 Alfred 与你的 Mac 的常见配置问题。</string>
+	<key>Troubleshooting</key>
+	<string>故障排查</string>
+	<key>Try Searching the Preferences</key>
+	<string>试着搜索偏好设置</string>
+	<key>URLs and Custom Searches</key>
+	<string>网址与自定义搜索</string>
+	<key>Uncategorised</key>
+	<string>未分类</string>
+	<key>Unintelligent</key>
+	<string>非智能搜索</string>
+	<key>Unintelligent:</key>
+	<string>非智能搜索：</string>
+	<key>Universal Actions</key>
+	<string>通用动作</string>
+	<key>Unknown IP</key>
+	<string>未知 IP</string>
+	<key>Update</key>
+	<string>更新</string>
+	<key>Update and restart Alfred</key>
+	<string>更新并重启 Alfred</string>
+	<key>Upgrade your Powerpack</key>
+	<string>升级增强包</string>
+	<key>Usage</key>
+	<string>使用统计</string>
+	<key>Use .com for Google searches</key>
+	<string>使用 .com 进行 Google 搜索</string>
+	<key>Use comma as decimal separator</key>
+	<string>使用逗号作为小数分隔符</string>
+	<key>Use decimal point and comma as decimal separator</key>
+	<string>同时使用小数点和逗号作为小数分隔符</string>
+	<key>Use decimal point as decimal separator</key>
+	<string>使用小数点作为小数分隔符</string>
+	<key>Use keyword followed by a word to suggest spellings as you type then copy the selected spelling to the clipboard on action. Use cmd+o to open the result in Dictionary.app</key>
+	<string>输入关键词和单词后，Alfred 会在你输入时给出拼写建议；执行动作时，将所选拼写复制到剪贴板。使用 cmd+o 可在“词典”App 中打开结果。</string>
+	<key>Use keyword followed by a word to suggest spellings as you type then open the selected word in Dictionary.app</key>
+	<string>输入关键词和单词后，Alfred 会在你输入时给出拼写建议；执行动作时，在“词典”App 中打开所选单词。</string>
+	<key>Use macOS Metadata Default Ordering (More Performance)</key>
+	<string>使用 macOS 元数据默认排序（性能更好）</string>
+	<key>Use macOS http proxy settings for scripts</key>
+	<string>脚本使用 macOS 的 HTTP 代理设置</string>
+	<key>Use macOS locale specified decimal separator</key>
+	<string>使用 macOS 区域设置指定的小数分隔符</string>
+	<key>Use specified keywords to change the system volume on your Mac.</key>
+	<string>使用指定关键词调节 Mac 的系统音量。</string>
+	<key>Use the keyword followed by the search term, e.g. 'find magictricks.pdf' to reveal the file in Finder.</key>
+	<string>在关键词后输入搜索词，例如 'find magictricks.pdf'，即可在 Finder 中显示该文件。</string>
+	<key>Use the keyword followed by the search term, e.g. 'in rabbit from hat' to look for the contents of a file.</key>
+	<string>在关键词后输入搜索词，例如 'in rabbit from hat'，即可搜索文件内容。</string>
+	<key>Use the keyword followed by the search term, e.g. 'open magictricks.pdf' to open the specified file.</key>
+	<string>在关键词后输入搜索词，例如 'open magictricks.pdf'，即可打开指定文件。</string>
+	<key>Use the keyword followed by the tags, e.g. 'tags magic tricks' to look for files tagged with all matching terms.</key>
+	<string>在关键词后输入标签，例如 'tags magic tricks'，即可搜索带有全部匹配标签的文件。</string>
+	<key>Use the specified keywords to perform application actions.</key>
+	<string>使用指定关键词执行应用动作。</string>
+	<key>Use the specified keywords to perform the system actions.</key>
+	<string>使用指定关键词执行系统动作。</string>
+	<key>Use these to filter out files you are not interested in when using the open, reveal and inside keywords. For more complex filtering, use custom filter workflows.</key>
+	<string>使用这些选项，可在使用 open、reveal 和 inside 关键词时过滤掉你不关心的文件。如需更复杂的过滤，请使用自定义过滤工作流。</string>
+	<key>Use ⌘L to show the typed text as Large Type. Some result items will contextually show something other than the typed text (e.g. Calculator), use ⌘⌥L to force show the typed text.</key>
+	<string>使用 ⌘L 将输入的文字以大字号显示。部分结果项会根据上下文显示与输入不同的内容（例如计算器），此时可使用 ⌘⌥L 强制显示输入的文字。</string>
+	<key>User Defaults</key>
+	<string>用户默认值</string>
+	<key>Using the file search keywords is the best way to find files; it keeps the default results both fast and focused.</key>
+	<string>使用文件搜索关键词是查找文件的最佳方式，它能让默认结果既快速又聚焦。</string>
+	<key>Version</key>
+	<string>版本</string>
+	<key>View Documentation</key>
+	<string>查看文档</string>
+	<key>View in Alfred</key>
+	<string>在 Alfred 中查看</string>
+	<key>Viewer, Emailing</key>
+	<string>查看、邮件</string>
+	<key>Volume Down:</key>
+	<string>调低音量：</string>
+	<key>Volume Up:</key>
+	<string>调高音量：</string>
+	<key>Volumes you don't want to see in the results when using the eject.</key>
+	<string>使用推出功能时，不希望出现在结果中的卷。</string>
+	<key>WARNING: Selecting this will slow down and muddle the default search results considerably. Use 'open and' find' for file operations instead.</key>
+	<string>警告：勾选后默认搜索结果会明显变慢且混乱。文件操作请改用 open 与 find 关键词。</string>
+	<key>WARNING: Selecting this will slow down and muddle the default search results considerably. Use 'open' and 'find' for file operations instead.</key>
+	<string>警告：勾选后，默认搜索结果会明显变慢且变得混乱。文件操作请改用“open”和“find”关键词。</string>
+	<key>Web Bookmarks</key>
+	<string>网页书签</string>
+	<key>Web Search</key>
+	<string>网页搜索</string>
+	<key>When iOS Remote connects</key>
+	<string>iOS 遥控连接时</string>
+	<key>Where are you</key>
+	<string>所在地区</string>
+	<key>Where are you:</key>
+	<string>所在地区：</string>
+	<key>Where to show the bookmarks. Use a keyword to keep Alfred's default results free from noise.</key>
+	<string>书签的显示位置。使用关键词可让 Alfred 的默认结果保持简洁。</string>
+	<key>Window</key>
+	<string>窗口</string>
+	<key>With workflows, you can extend Alfred and get things done in your own way. Upgrade to the Powerpack to unlock workflows and boost your productivity!</key>
+	<string>通过工作流，你可以按自己的方式扩展 Alfred，高效完成工作。升级到增强包即可解锁工作流，提升效率！</string>
+	<key>Workflow</key>
+	<string>工作流</string>
+	<key>Workflows</key>
+	<string>工作流</string>
+	<key>You are using Alfred</key>
+	<string>你正在使用 Alfred</string>
+	<key>You are using Alfred 6.0.3 [3225]</key>
+	<string>你正在使用 Alfred 6.0.3 [3225]</string>
+	<key>You are using Alfred*</key>
+	<string>你正在使用 Alfred*</string>
+	<key>default screen</key>
+	<string>默认屏幕</string>
+	<key>iCloud Bookmarks</key>
+	<string>iCloud 书签</string>
+	<key>in bookmark's source browser</key>
+	<string>在书签的来源浏览器中</string>
+	<key>in default results</key>
+	<string>在默认结果中</string>
+	<key>in macOS default browser</key>
+	<string>在 macOS 默认浏览器中</string>
+	<key>macOS Applications folder</key>
+	<string>macOS 应用程序文件夹</string>
+	<key>pre-releases</key>
+	<string>预发布版本</string>
+	<key>updates</key>
+	<string>更新</string>
+	<key>via keyword</key>
+	<string>通过关键词</string>
+	<key>← Troubleshooting</key>
+	<string>← 故障排查</string>
+	<key>⇧ to Quick Look selected item</key>
+	<string>按 ⇧ 快速查看所选项目</string>
+</dict>
+</plist>

@@ -1,0 +1,8 @@
+*.x64
+*.a64
+*.fat
+*.dylib
+*.app
+*.dat
+*.bak
+.DS_Store
