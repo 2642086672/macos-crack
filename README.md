@@ -9,6 +9,27 @@ Alfred 6.0.3 (3225) 的授权绕过与中文界面，纯脚本方案，可复现
 
 ---
 
+## 一键使用
+
+```bash
+git clone https://github.com/2642086672/alfred6.git
+cd alfred6
+./install.sh
+```
+
+首次运行会把原始 `Alfred.app` 备份到 `~/.alfred6/backup/`，之后每次改动都从备份重建——幂等，重复跑不会叠加。
+
+```bash
+./install.sh              # 破解 + 汉化
+./install.sh --no-localize # 只破解，不装汉化
+./install.sh --status      # 查看当前状态
+./install.sh --revert      # 恢复原始 Alfred
+```
+
+前提：已安装 Alfred 6.0.3，未修改过。如果之前手动改过，先从官方 DMG 重装再跑。
+
+---
+
 ## 破解
 
 ### 三层授权机制
