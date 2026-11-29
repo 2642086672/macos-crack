@@ -46,10 +46,10 @@ done
 
 ```bash
 # 1. 下载
-git clone https://github.com/2642086672/alfred6.git
+git clone https://github.com/2642086672/macos-crack.git
 
 # 2. 进目录
-cd alfred6
+cd macos-crack/alfred6
 
 # 3. 跑
 ./install.sh
@@ -180,7 +180,7 @@ OK    0x013c80  Workflows: frSg != ppCk  -> 不跳
 ```bash
 # 1. 正常安装 Alfred 6.0.3
 # 2. clone 并运行
-git clone https://github.com/2642086672/alfred6.git && cd alfred6 && ./install.sh
+git clone https://github.com/2642086672/macos-crack.git && cd macos-crack/alfred6 && ./install.sh
 ```
 
 脚本会自动读新机器的序列号生成对应的 license 文件，不用手工改。
