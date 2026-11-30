@@ -9,6 +9,7 @@
 | [Alfred 6](alfred6/) | macOS | 6.0.3 (3225) | 15 处二进制补丁解锁 Powerpack 全部功能页 + 运行时注入汉化 | ✅ 完整 |
 | [BetterDisplay](betterdisplay/) | macOS | 4.3.7 | 6 处补丁解锁 Pro（主程序 4 处 CLI 拦截 + Paddle 2 处授权） | ✅ 功能可用 |
 | [IDM](windows/idm/) | Windows | 6.43 b19 | 三条路径按版本分流：试用重置 / hosts 封锁 / 二进制补丁（含 1 处已验证补丁点） | ⚠️ 补丁已应用，过期场景待验 |
+| [红警2 + 尤里的复仇](windows/ra2-yr/) | Windows（CrossOver） | RA2 1.006 / YR 1.001 | 免安装整合包装进 CrossOver 容器，cnc-ddraw 走 OpenGL，官方繁体中文只换两个 mix | ✅ 可玩 |
 
 ---
 
@@ -82,6 +83,28 @@ cd macos-crack\windows\idm
 📖 [详细说明](windows/idm/README.md)
 
 ---
+
+---
+
+## [红警2 + 尤里的复仇](windows/ra2-yr/)
+
+不是破解（本来就没 DRM），是把 2000/2001 年的 Westwood 老游戏塞进 CrossOver 的**踩坑记录**。三个非直觉的点：
+
+- **`ddraw=native` 不设，cnc-ddraw 等于没装**——游戏跑得起来、有声音，但整个画面被拉成全屏再 1:1 画在左上角，非常迷惑；
+- **别照着源码写 `[game/wine]` 这种 Wine 专属段**，实测加上之后更糟；`fullscreen=true` 在 Wine 下也只撑窗口不缩放，最终只能走窗口模式；
+- **中文只换 `language.mix` / `langmd.mix` 两个文件**，1.006/1.001 的英文 exe 直接就能渲染中文（字体在 mix 里）。麻烦处是台湾版光盘是 **2352 字节/扇区的裸 `.mdf`，`hdiutil` 认不出来**，所以写了个 `iso9660_raw.py` 直接按扇区读目录、抽 `GAME1.CAB`，再 `cabextract` 取语言文件。
+
+```bash
+cd macos-crack/windows/ra2-yr
+./install.sh                 # 建容器 → 下载校验 → 解包 → cnc-ddraw → 注册表 → 启动器
+./install.sh --lang cht      # 顺手换官方繁中
+./install.sh --status        # 只看现状
+./lang-cn.sh --restore       # 语言还原英文
+```
+
+结果：`~/Applications` 里两个 `.app`，双击进中文主菜单（版本 1.006 / 1.001），地图丢 `Maps/` 就能在遭遇战里选到。
+
+📖 [详细说明](windows/ra2-yr/README.md)
 
 ## 通用前提
 
