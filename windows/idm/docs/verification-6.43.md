@@ -9,7 +9,7 @@
 > 目的：判定「hosts / 防火墙阻断」在目标版本上到底挡不挡得住授权弹窗，并区分
 > **「服务端判定」** 与 **「本地判定」** 两种失效模式。
 > 适用对象：Windows 上的 Internet Download Manager 6.43（亦可回测 6.38–6.42 作对照）。
-> 配套脚本：`D:\idm-unlock\tools\netblock.ps1`、`firewall.ps1`。
+> 配套脚本：`tools\netblock.ps1`、`firewall.ps1`。
 > 依据：`docs/auth-mechanism.md` **v1.1** —— 3.3 / 5.3 / 附录 B-3 / B-11 / B-12。
 > （注意：引用请用 v1.1；v1.0 的 3.2 节含防火墙错误，已修订，勿再引 v1.0 旧节。）
 
@@ -37,7 +37,7 @@
 | 工具 | 用途 | 获取 |
 |---|---|---|
 | Process Monitor (ProcMon) | 抓 IDMan.exe 的 TCP Connect / UDP Send | Sysinternals 官方 |
-| 本仓库 `netblock.ps1` / `firewall.ps1` | 施加 / 撤销阻断 | `D:\idm-unlock\tools\` |
+| 本仓库 `netblock.ps1` / `firewall.ps1` | 施加 / 撤销阻断 | `tools\` |
 | 管理员 PowerShell | hosts 与防火墙都要提权 | 右键"以管理员身份运行" |
 | 秒表 / 计时 | 记录弹窗出现时间（更新定时器约 225s 一轮） | — |
 
@@ -63,8 +63,8 @@
 Get-Process IDMan,IDMGrHlp,IDMIntegrator64 -ErrorAction SilentlyContinue | Stop-Process -Force
 
 # 2) 确认当前没有任何阻断（干净基线）
-powershell -ExecutionPolicy Bypass -File D:\idm-unlock\tools\netblock.ps1   -Action list
-powershell -ExecutionPolicy Bypass -File D:\idm-unlock\tools\firewall.ps1   -Action list
+powershell -ExecutionPolicy Bypass -File tools\netblock.ps1   -Action list
+powershell -ExecutionPolicy Bypass -File tools\firewall.ps1   -Action list
 
 # 3) 记录 IDM 授权状态（试用第几天 / 是否显示已注册 / 是否已在弹窗）
 #    打开 IDM 看 About，或看注册表 Serial 是否存在（是否存在即可，不要改）
@@ -216,8 +216,8 @@ ipconfig /flushdns
 ### 4.1 步骤
 
 ```powershell
-# 1) 施加 hosts 封锁（会先备份到 D:\idm-unlock\backup\hosts-<时间戳>）
-powershell -ExecutionPolicy Bypass -File D:\idm-unlock\tools\netblock.ps1 -Action add
+# 1) 施加 hosts 封锁（会先备份到 backup\hosts-<时间戳>）
+powershell -ExecutionPolicy Bypass -File tools\netblock.ps1 -Action add
 
 # 2) 验证解析确实被劫持（用 GetHostAddresses：它会读 hosts；
 #    注意 Resolve-DnsName 走 DNS 查询、不读 hosts，不能用来验证 hosts 生效）
@@ -264,10 +264,10 @@ Get-Process IDMan -ErrorAction SilentlyContinue | Stop-Process -Force
 
 ```powershell
 # 承接 A 组（hosts 已在）；再叠加防火墙整进程出站阻断
-powershell -ExecutionPolicy Bypass -File D:\idm-unlock\tools\firewall.ps1 -Action add
+powershell -ExecutionPolicy Bypass -File tools\firewall.ps1 -Action add
 
 # 确认规则在
-powershell -ExecutionPolicy Bypass -File D:\idm-unlock\tools\firewall.ps1 -Action list
+powershell -ExecutionPolicy Bypass -File tools\firewall.ps1 -Action list
 # 或直接：
 Get-NetFirewallRule -DisplayName 'IDM-BLOCK-*' | Format-Table DisplayName,Enabled,Direction,Action
 
@@ -375,12 +375,12 @@ Get-Process IDMan -ErrorAction SilentlyContinue | Stop-Process -Force
 ## 8. 收尾：回落干净
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File D:\idm-unlock\tools\firewall.ps1 -Action remove
-powershell -ExecutionPolicy Bypass -File D:\idm-unlock\tools\netblock.ps1   -Action remove
+powershell -ExecutionPolicy Bypass -File tools\firewall.ps1 -Action remove
+powershell -ExecutionPolicy Bypass -File tools\netblock.ps1   -Action remove
 ipconfig /flushdns
 ```
 
-hosts 若需还原到封锁前，可从 `D:\idm-unlock\backup\hosts-<时间戳>` 取回。
+hosts 若需还原到封锁前，可从 `backup\hosts-<时间戳>` 取回。
 
 ---
 

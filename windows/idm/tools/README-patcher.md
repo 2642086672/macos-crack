@@ -8,7 +8,7 @@
 ## 1. 安装
 
 ```bash
-cd D:/idm-unlock/tools
+cd tools
 pip install -r requirements.txt
 ```
 
