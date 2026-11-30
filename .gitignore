@@ -6,3 +6,12 @@
 *.dat
 *.bak
 .DS_Store
+
+# Windows / Python
+__pycache__/
+*.pyc
+*.pyo
+idm_patcher_scan.json
+idm_pe_manifest.json
+windows/idm/backup/
+windows/idm/tmp/
